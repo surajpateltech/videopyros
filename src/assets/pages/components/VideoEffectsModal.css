@@ -1,0 +1,54 @@
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+  
+  .modal-content {
+    background-color: #2a2a2a;
+    padding: 30px;
+    border-radius: 8px;
+    min-width: 400px;
+  }
+  
+  .effects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin: 20px 0;
+  }
+  
+  .effect-button {
+    padding: 15px;
+    border: none;
+    border-radius: 4px;
+    background-color: #3a3a3a;
+    color: white;
+    cursor: pointer;
+  }
+  
+  .effect-button:hover {
+    background-color: #4a4a4a;
+  }
+  
+  .close-button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+    margin-top: 20px;
+  }
+  
+  .close-button:hover {
+    background-color: #45a049;
+  }

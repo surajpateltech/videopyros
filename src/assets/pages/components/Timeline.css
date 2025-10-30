@@ -1,0 +1,51 @@
+.timeline {
+    background-color: #2a2a2a;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 20px;
+  }
+  
+  .timeline-ruler {
+    height: 20px;
+    background-color: #3a3a3a;
+    border-radius: 4px;
+    position: relative;
+    cursor: pointer;
+  }
+  
+  .timeline-progress {
+    height: 100%;
+    background-color: #4CAF50;
+    border-radius: 4px;
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+  
+  .clips-container {
+    margin-top: 10px;
+    position: relative;
+    height: 60px;
+  }
+  
+  .clip {
+    position: absolute;
+    height: 50px;
+    background-color: #4a4a4a;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  
+  .clip.selected {
+    background-color: #5a5a5a;
+    border: 2px solid #4CAF50;
+  }
+  
+  .clip-info {
+    padding: 5px;
+    font-size: 12px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }

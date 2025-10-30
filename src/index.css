@@ -1,0 +1,17 @@
+:root {
+  --bg-primary: #ffffff;
+  --text-primary: #333333;
+  --accent-color: rgb(245, 117, 4);
+}
+
+[data-theme='dark'] {
+  --bg-primary: #121212;
+  --text-primary: #ffffff;
+  --accent-color: #ff9800;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.3s, color 0.3s;
+}

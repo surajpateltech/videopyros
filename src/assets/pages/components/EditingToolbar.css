@@ -1,0 +1,32 @@
+.editing-toolbar {
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+    background-color: #2a2a2a;
+    border-radius: 8px;
+  }
+  
+  .editing-toolbar button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    background-color: #3a3a3a;
+    color: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .editing-toolbar button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+  
+  .editing-toolbar button:hover:not(:disabled) {
+    background-color: #4a4a4a;
+  }
+  
+  .editing-toolbar button svg {
+    font-size: 16px;
+  }
